@@ -27,6 +27,14 @@ that polls sensor data every 2 seconds and renders dual-axis Chart.js graphs in 
 
 ---
 
+## 📸 Dashboard Preview
+
+| Live Sensor Charts | Automation Event Log |
+|:-:|:-:|
+| ![Charts](assets/dashboard_charts.png) | ![Events](assets/dashboard_events.png) |
+
+---
+
 ## ✅ Requirements Coverage
 
 | Requirement | Implementation |
@@ -83,14 +91,6 @@ task3-iot-dashboard/
 | `/api/stats` | GET | Avg, Max, Min, Motion count |
 | `/api/events` | GET | Recent automation events |
 | `/api/hardware` | GET | ESP32 connection status |
-
----
-
-## 📸 Dashboard Preview
-
-| Live Sensor Charts | Automation Event Log |
-|:-:|:-:|
-| ![Charts](assets/dashboard_charts.png) | ![Events](assets/dashboard_events.png) |
 
 ---
 
